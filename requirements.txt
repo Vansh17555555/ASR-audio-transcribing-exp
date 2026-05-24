@@ -1,0 +1,11 @@
+jiwer>=3.0.0
+rapidfuzz>=3.0.0
+deepgram-sdk>=3.0.0
+openai-whisper
+transformers
+torch
+torchaudio
+librosa
+soundfile
+numpy
+tqdm

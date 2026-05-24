@@ -1,0 +1,101 @@
+{
+  "deepgram_nova_2": {
+    "overall": {
+      "avg_wer": 0.6082,
+      "entity_hit_rate": 0.35,
+      "avg_latency": 0.5357
+    },
+    "by_condition": {
+      "quiet": {
+        "avg_wer": 0.5771,
+        "entity_hit_rate": 0.6,
+        "avg_latency": 0.4024,
+        "count": 5
+      },
+      "noisy": {
+        "avg_wer": 0.516,
+        "entity_hit_rate": 0.4,
+        "avg_latency": 0.4954,
+        "count": 5
+      },
+      "phone": {
+        "avg_wer": 0.6467,
+        "entity_hit_rate": 0.4,
+        "avg_latency": 0.5312,
+        "count": 5
+      },
+      "rushed": {
+        "avg_wer": 0.6929,
+        "entity_hit_rate": 0.0,
+        "avg_latency": 0.7137,
+        "count": 5
+      }
+    }
+  },
+  "whisper_medium": {
+    "overall": {
+      "avg_wer": 0.7438,
+      "entity_hit_rate": 0.3,
+      "avg_latency": 2.2809
+    },
+    "by_condition": {
+      "quiet": {
+        "avg_wer": 0.7576,
+        "entity_hit_rate": 0.4,
+        "avg_latency": 1.1341,
+        "count": 5
+      },
+      "noisy": {
+        "avg_wer": 0.7112,
+        "entity_hit_rate": 0.6,
+        "avg_latency": 1.3839,
+        "count": 5
+      },
+      "phone": {
+        "avg_wer": 0.6867,
+        "entity_hit_rate": 0.2,
+        "avg_latency": 5.2169,
+        "count": 5
+      },
+      "rushed": {
+        "avg_wer": 0.8195,
+        "entity_hit_rate": 0.0,
+        "avg_latency": 1.3885,
+        "count": 5
+      }
+    }
+  },
+  "indic_wav2vec": {
+    "overall": {
+      "avg_wer": 0.5592,
+      "entity_hit_rate": 0.25,
+      "avg_latency": 0.5165
+    },
+    "by_condition": {
+      "quiet": {
+        "avg_wer": 0.3971,
+        "entity_hit_rate": 0.4,
+        "avg_latency": 0.0217,
+        "count": 5
+      },
+      "noisy": {
+        "avg_wer": 0.5843,
+        "entity_hit_rate": 0.4,
+        "avg_latency": 0.0228,
+        "count": 5
+      },
+      "phone": {
+        "avg_wer": 0.561,
+        "entity_hit_rate": 0.2,
+        "avg_latency": 2.0008,
+        "count": 5
+      },
+      "rushed": {
+        "avg_wer": 0.6945,
+        "entity_hit_rate": 0.0,
+        "avg_latency": 0.0208,
+        "count": 5
+      }
+    }
+  }
+}

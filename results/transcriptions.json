@@ -1,0 +1,565 @@
+{
+  "03_hsr_layout": {
+    "ground_truth": "एचएसआर लेआउट की बुकिंग करनी है",
+    "condition": "phone",
+    "entities": [
+      "HSR Layout",
+      "एचएसआर लेआउट"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "अरे मुझे HSR layout की booking करनी है.",
+        "latency": 0.4041,
+        "wer": 0.8333,
+        "entity_hit": true
+      },
+      "whisper_medium": {
+        "transcript": "अरे मुझे इच्छासार बुक्इं करनी हैं।",
+        "latency": 20.4144,
+        "wer": 0.8333,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "अरे मुझे एचरहसाहर लेआउट की बुकिंग कर नी है",
+        "latency": 9.904,
+        "wer": 0.8333,
+        "entity_hit": false
+      }
+    }
+  },
+  "11_banashankari": {
+    "ground_truth": "बनशंकरी बस स्टैंड के लिए ऑटो चाहिए",
+    "condition": "phone",
+    "entities": [
+      "Banashankari",
+      "बनशंकरी"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "बना शंकरी bus stand के लिए auto चाहिए भईया.",
+        "latency": 0.8103,
+        "wer": 0.8571,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "बना शंकरी बस टेंड के लिए अटो जैये बिया।",
+        "latency": 1.9322,
+        "wer": 0.8571,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "बना शमकरी बस्टैं के लिए ऑटो चहिएपिया",
+        "latency": 0.0306,
+        "wer": 0.5714,
+        "entity_hit": false
+      }
+    }
+  },
+  "02_indiranagar": {
+    "ground_truth": "इन्दिरानगर मेट्रो स्टेशन कहाँ है",
+    "condition": "noisy",
+    "entities": [
+      "Indiranagar",
+      "इन्दिरानगर",
+      "इंदिरानगर"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "इंदिरा नगर मेट्रो station कहां है?",
+        "latency": 0.2762,
+        "wer": 0.8,
+        "entity_hit": true
+      },
+      "whisper_medium": {
+        "transcript": "इंदीरानगर मेट्रो सेशन कहां हैं?",
+        "latency": 1.5193,
+        "wer": 0.8,
+        "entity_hit": true
+      },
+      "indic_wav2vec": {
+        "transcript": "इंदिरा नगर मेट्रो स्टेशन का है",
+        "latency": 0.0215,
+        "wer": 0.6,
+        "entity_hit": true
+      }
+    }
+  },
+  "05_electronic_city": {
+    "ground_truth": "इलेक्ट्रॉनिक सिटी का रास्ता बताओ",
+    "condition": "quiet",
+    "entities": [
+      "Electronic City",
+      "इलेक्ट्रॉनिक सिटी"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "Electronic city का रास्ता बताओ यार.",
+        "latency": 0.2357,
+        "wer": 0.6,
+        "entity_hit": true
+      },
+      "whisper_medium": {
+        "transcript": "Electronic City का रस्ता बताओ यार",
+        "latency": 0.8105,
+        "wer": 0.8,
+        "entity_hit": true
+      },
+      "indic_wav2vec": {
+        "transcript": "इलेक्ट्रॉनिक सिटी का रास्ता बताओ यार",
+        "latency": 0.0215,
+        "wer": 0.2,
+        "entity_hit": true
+      }
+    }
+  },
+  "14_silk_board": {
+    "ground_truth": "सिल्क बोर्ड जंक्शन पर बहुत ट्रैफिक जाम है",
+    "condition": "noisy",
+    "entities": [
+      "Silk Board",
+      "सिल्क बोर्ड"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "सिल्क boot जंक्शन पर बहुत traffic जाना है",
+        "latency": 1.3641,
+        "wer": 0.375,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "Selkwood junction पर बहुत traffic jam हैं।",
+        "latency": 0.8505,
+        "wer": 0.75,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "सिल्कबोड जंक्शन पर बहुत ट्रैफ़िक जामा",
+        "latency": 0.0218,
+        "wer": 0.625,
+        "entity_hit": false
+      }
+    }
+  },
+  "17_rajajinagar": {
+    "ground_truth": "राजाजीनगर इंडस्ट्रियल एरिया का रास्ता बताइए",
+    "condition": "quiet",
+    "entities": [
+      "Rajajinagar",
+      "राजाजीनगर"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "राजा जी industrial area का रास्ता बताइए.",
+        "latency": 0.463,
+        "wer": 0.6667,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "राजाजी इंड़स्ट्रियल एरिया का रस्ता बताई हैं?",
+        "latency": 1.7806,
+        "wer": 0.8333,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "राजा जी इंडस्ट्रियल एरिया का रास्ता बताइए",
+        "latency": 0.0224,
+        "wer": 0.3333,
+        "entity_hit": false
+      }
+    }
+  },
+  "19_ulsoor": {
+    "ground_truth": "हलसूरु लेक के पास का लोकेशन डालो",
+    "condition": "phone",
+    "entities": [
+      "Ulsoor",
+      "हलसूरु",
+      "उलसूर"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "हलसुर lake के पास का location डालो ना.",
+        "latency": 0.2945,
+        "wer": 0.5714,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "अल्सूर लेक के पास का लोकेशन डालोना",
+        "latency": 1.292,
+        "wer": 0.2857,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "हलसूर लेख के पास का लोकेशन डालोना",
+        "latency": 0.022,
+        "wer": 0.4286,
+        "entity_hit": true
+      }
+    }
+  },
+  "12_hebbal": {
+    "ground_truth": "हेब्बल फ्लाईओवर चलो भैया जल्दी फ्लाइट छूट जाएगी",
+    "condition": "rushed",
+    "entities": [
+      "Hebbal",
+      "हेब्बल"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "Heval flyover ले चलो भैया बस छूट जाएगी मेरी.",
+        "latency": 0.7877,
+        "wer": 0.75,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "हेबल फ्लाइववर लेते लो बिया बस चुट जाएगी मेरी",
+        "latency": 2.0018,
+        "wer": 1.0,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "हेवल फ्लाईवर ले चलो बैया बस छूट जाएगी मेरी",
+        "latency": 0.0241,
+        "wer": 0.875,
+        "entity_hit": false
+      }
+    }
+  },
+  "18_frazer_town": {
+    "ground_truth": "फ्रेज़र टाउन मॉस्क रोड पर काफी शोर है",
+    "condition": "noisy",
+    "entities": [
+      "Frazer Town",
+      "फ्रेज़र टाउन"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "फ्रीजर town mask road पर काफी शोर है",
+        "latency": 0.2707,
+        "wer": 0.5,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "फ्रेसर टाउन मास्क रोट पर काफी शो रहा है।",
+        "latency": 1.9907,
+        "wer": 0.625,
+        "entity_hit": true
+      },
+      "indic_wav2vec": {
+        "transcript": "रिज़रव डाउन मास्करोट पर काफ़ी शोर है",
+        "latency": 0.0208,
+        "wer": 0.625,
+        "entity_hit": false
+      }
+    }
+  },
+  "15_majestic": {
+    "ground_truth": "मजेस्टिक रेलवे स्टेशन की बुकिंग करनी है",
+    "condition": "phone",
+    "entities": [
+      "Majestic",
+      "मजेस्टिक"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "Machasstic railway station की booking करनी है.",
+        "latency": 0.2628,
+        "wer": 0.5714,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "Magestic Railway Station की पॉकिंग करने हैं",
+        "latency": 0.9422,
+        "wer": 0.8571,
+        "entity_hit": true
+      },
+      "indic_wav2vec": {
+        "transcript": "मचास्टैकरे्वेस्टेशन की किं करनी है",
+        "latency": 0.0253,
+        "wer": 0.5714,
+        "entity_hit": false
+      }
+    }
+  },
+  "09_bellandur": {
+    "ground_truth": "बेलंदूर लेक के पास गाड़ी रोक देना",
+    "condition": "quiet",
+    "entities": [
+      "Bellandur",
+      "बेलंदूर"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "बेलनदूर lake के पास गाड़ी रोक देना.",
+        "latency": 0.2802,
+        "wer": 0.2857,
+        "entity_hit": true
+      },
+      "whisper_medium": {
+        "transcript": "वेलन दूर लेक के पास गाडी रोग देना",
+        "latency": 1.3374,
+        "wer": 0.5714,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "वेलनदूर लेख के पास गाड़ी रोक देना",
+        "latency": 0.0217,
+        "wer": 0.2857,
+        "entity_hit": false
+      }
+    }
+  },
+  "08_mg_road": {
+    "ground_truth": "एमजी रोड मेट्रो स्टेशन पर रोकिए",
+    "condition": "rushed",
+    "entities": [
+      "MG Road",
+      "एमजी रोड"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "एमजी मेट्रो station पर रुकिए.",
+        "latency": 0.4958,
+        "wer": 0.5,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "MG Metro Station पर रुकिये",
+        "latency": 0.6268,
+        "wer": 0.8333,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "एमजी मेट्रो स्टेशन पर रुकिए",
+        "latency": 0.0198,
+        "wer": 0.3333,
+        "entity_hit": false
+      }
+    }
+  },
+  "20_yelahanka": {
+    "ground_truth": "यलाहंका न्यू टाउन चलो फटाफट",
+    "condition": "rushed",
+    "entities": [
+      "Yelahanka",
+      "यलाहंका"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "यह long का new town चलो फटाफट.",
+        "latency": 0.9874,
+        "wer": 1.0,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "यला अंका निव्टान चलो पड़ावत्ट।",
+        "latency": 1.4255,
+        "wer": 0.8,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "उकालाम का न्यूटाम चलो फटावट",
+        "latency": 0.0201,
+        "wer": 0.8,
+        "entity_hit": false
+      }
+    }
+  },
+  "13_btm_layout": {
+    "ground_truth": "बीटीएम लेआउट सेकंड स्टेज जाना है",
+    "condition": "quiet",
+    "entities": [
+      "BTM Layout",
+      "बीटीएम लेआउट"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "BTM layout second state जाना है भैया.",
+        "latency": 0.7618,
+        "wer": 0.8333,
+        "entity_hit": true
+      },
+      "whisper_medium": {
+        "transcript": "Btm layout second stage जाना है विया",
+        "latency": 0.7828,
+        "wer": 0.8333,
+        "entity_hit": true
+      },
+      "indic_wav2vec": {
+        "transcript": "बीटीएम ले आउट सेकंड स्टेट जाना है भिया",
+        "latency": 0.022,
+        "wer": 0.6667,
+        "entity_hit": true
+      }
+    }
+  },
+  "06_marathahalli": {
+    "ground_truth": "मराठहल्ली ब्रिज के पास छोड़ देना",
+    "condition": "noisy",
+    "entities": [
+      "Marathahalli",
+      "मराठहल्ली"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "मराठली bridge के पास छोड़ देना.",
+        "latency": 0.2816,
+        "wer": 0.3333,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "पराइज पास चोड़ देना।",
+        "latency": 1.0509,
+        "wer": 0.6667,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "मराट हली ब्रिज के पास छोड़ दना",
+        "latency": 0.0302,
+        "wer": 0.5,
+        "entity_hit": false
+      }
+    }
+  },
+  "07_jayanagar": {
+    "ground_truth": "जयनगर फोर्थ ब्लॉक जाना है",
+    "condition": "phone",
+    "entities": [
+      "Jayanagar",
+      "जयनगर"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "जयनगर Fourth Block जाना है.",
+        "latency": 0.8844,
+        "wer": 0.4,
+        "entity_hit": true
+      },
+      "whisper_medium": {
+        "transcript": "जैनगर फुर्थ ब्लॉक जाना हैं",
+        "latency": 1.5038,
+        "wer": 0.6,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "चयनगर फोर्थ ब्लॉग जाना है",
+        "latency": 0.022,
+        "wer": 0.4,
+        "entity_hit": false
+      }
+    }
+  },
+  "16_domlur": {
+    "ground_truth": "डोमलूर फ्लाईओवर की तरफ ले लो जल्दी",
+    "condition": "rushed",
+    "entities": [
+      "Domlur",
+      "डोमलूर"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "तुम लूट, फ्लाई over की तरफ ले लो, जल्दी जल्दी.",
+        "latency": 1.0056,
+        "wer": 0.7143,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "दोम लूड फ्लायोवर की तरफ ले लो जल्डि जल्डि",
+        "latency": 1.7023,
+        "wer": 0.7143,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "डुमलूर फ्लाईवर की तरफ़ चलो जल्दी जल्दी",
+        "latency": 0.0196,
+        "wer": 0.7143,
+        "entity_hit": false
+      }
+    }
+  },
+  "04_whitefield": {
+    "ground_truth": "व्हाइटफील्ड चलो भैया जल्दी",
+    "condition": "rushed",
+    "entities": [
+      "Whitefield",
+      "व्हाइटफील्ड"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "Whiteprint जी चलो भैया जल्दी.",
+        "latency": 0.292,
+        "wer": 0.5,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "वाइट फिन्ट चलो भियार जल्दी",
+        "latency": 1.1863,
+        "wer": 0.75,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "वाइफिचलो बैहार जल्दी",
+        "latency": 0.0202,
+        "wer": 0.75,
+        "entity_hit": false
+      }
+    }
+  },
+  "10_malleshwaram": {
+    "ground_truth": "मल्लेश्वरम एथ क्रॉस पर बहुत भीड़ है",
+    "condition": "noisy",
+    "entities": [
+      "Malleshwaram",
+      "मल्लेश्वरम"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "मल्लेश्वर हम h cross पर बहुत भीड़ है.",
+        "latency": 0.2847,
+        "wer": 0.5714,
+        "entity_hit": true
+      },
+      "whisper_medium": {
+        "transcript": "मलेश्वरम एट्सकॉरस पर बाद बीड़ है।",
+        "latency": 1.5079,
+        "wer": 0.7143,
+        "entity_hit": true
+      },
+      "indic_wav2vec": {
+        "transcript": "मलेश्वरम एसक्ॉस पर बहुत भी है",
+        "latency": 0.0196,
+        "wer": 0.5714,
+        "entity_hit": true
+      }
+    }
+  },
+  "01_koramangala": {
+    "ground_truth": "मुझे कोरमंगला जाना है",
+    "condition": "quiet",
+    "entities": [
+      "Koramangala",
+      "कोरमंगला",
+      "कोरमंगला जाना"
+    ],
+    "models": {
+      "deepgram_nova_2": {
+        "transcript": "मुझे core मंगला जाना है.",
+        "latency": 0.2713,
+        "wer": 0.5,
+        "entity_hit": false
+      },
+      "whisper_medium": {
+        "transcript": "मुझे कुर मंगला जाना हैं",
+        "latency": 0.9593,
+        "wer": 0.75,
+        "entity_hit": false
+      },
+      "indic_wav2vec": {
+        "transcript": "मुझे कऔर मंगला जाना है",
+        "latency": 0.0207,
+        "wer": 0.5,
+        "entity_hit": false
+      }
+    }
+  }
+}
